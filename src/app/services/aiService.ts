@@ -5,9 +5,9 @@ export type AIProvider = 'gemini' | 'groq' | 'openai';
 
 // API Keys - WARNING: In production, these should be stored securely in environment variables
 const API_KEYS = {
-  gemini: 'AIzaSyAQRTMFiHt9XZ5ELXJF6bhmQ0dwoq7CId4',
-  groq: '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',
-  openai: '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',
+  gemini: 'yur api key',
+  groq: 'yur api key',
+  openai: 'yur api key',
 };
 
 interface AnalysisData {
