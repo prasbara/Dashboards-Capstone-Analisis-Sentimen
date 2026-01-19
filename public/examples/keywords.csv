@@ -1,0 +1,21 @@
+keyword,count,sentiment
+pelayanan,45,positive
+bagus,38,positive
+memuaskan,35,positive
+terima kasih,32,positive
+prima,28,positive
+responsif,25,positive
+cepat,22,positive
+lambat,25,negative
+kurang,20,negative
+buruk,18,negative
+mengecewakan,15,negative
+berbelit,12,negative
+biasa,20,neutral
+standar,18,neutral
+cukup,15,neutral
+lumayan,12,neutral
+online,40,neutral
+digital,35,neutral
+website,32,neutral
+aplikasi,28,neutral

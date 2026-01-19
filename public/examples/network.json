@@ -1,0 +1,76 @@
+{
+  "nodes": [
+    {
+      "id": "pemkotsemarang",
+      "label": "pemkotsemarang",
+      "group": 1,
+      "size": 25,
+      "sentiment": "Positif",
+      "color": "#10B981",
+      "val": 0
+    },
+    {
+      "id": "wargasemarang",
+      "label": "wargasemarang",
+      "group": 1,
+      "size": 18,
+      "sentiment": "Positif",
+      "color": "#10B981",
+      "val": 0
+    },
+    {
+      "id": "infosemarang",
+      "label": "infosemarang",
+      "group": 2,
+      "size": 20,
+      "sentiment": "Netral",
+      "color": "#6B7280",
+      "val": 0
+    },
+    {
+      "id": "kritikpemkot",
+      "label": "kritikpemkot",
+      "group": 3,
+      "size": 15,
+      "sentiment": "Negatif",
+      "color": "#EF4444",
+      "val": 0
+    },
+    {
+      "id": "supportpemkot",
+      "label": "supportpemkot",
+      "group": 1,
+      "size": 22,
+      "sentiment": "Positif",
+      "color": "#10B981",
+      "val": 0
+    }
+  ],
+  "links": [
+    {
+      "source": "pemkotsemarang",
+      "target": "wargasemarang",
+      "value": 8.0
+    },
+    {
+      "source": "pemkotsemarang",
+      "target": "supportpemkot",
+      "value": 10.0
+    },
+    {
+      "source": "wargasemarang",
+      "target": "supportpemkot",
+      "value": 7.0
+    },
+    {
+      "source": "infosemarang",
+      "target": "wargasemarang",
+      "value": 5.0
+    },
+    {
+      "source": "kritikpemkot",
+      "target": "infosemarang",
+      "value": 3.0
+    }
+  ]
+}

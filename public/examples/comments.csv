@@ -1,0 +1,16 @@
+id,username,comment,timestamp,sentiment,confidence
+1,budi_prasetyo,Pelayanan Pemkot Semarang sangat memuaskan! Terima kasih,2024-01-15 10:30:00,positive,0.95
+2,siti_rahma,Website sudah bagus tapi masih ada yang perlu diperbaiki,2024-01-15 11:45:00,neutral,0.72
+3,ahmad_fauzi,Lambat sekali prosesnya. Harus ditingkatkan,2024-01-15 12:00:00,negative,0.88
+4,linda_sari,Alhamdulillah sudah ada perbaikan. Semoga makin baik,2024-01-15 14:20:00,positive,0.82
+5,rio_pradipta,Biasa saja tidak ada yang istimewa,2024-01-15 15:10:00,neutral,0.65
+6,maya_kusuma,Sangat membantu! Terima kasih Pemkot Semarang,2024-01-16 08:15:00,positive,0.93
+7,andi_wijaya,Perlu peningkatan di bagian customer service,2024-01-16 09:30:00,negative,0.75
+8,dewi_lestari,Cukup bagus untuk ukuran pelayanan publik,2024-01-16 10:45:00,neutral,0.68
+9,rudi_hartono,Luar biasa! Semoga konsisten,2024-01-16 13:20:00,positive,0.91
+10,fitri_wulandari,Kurang responsif dalam menanggapi keluhan,2024-01-16 14:55:00,negative,0.79
+11,hendra_gunawan,Pelayanan prima. Mantap!,2024-01-17 08:00:00,positive,0.96
+12,nurul_hidayah,Lumayan bagus walau masih ada kekurangan,2024-01-17 09:20:00,neutral,0.71
+13,bambang_setiawan,Prosedur terlalu berbelit-belit,2024-01-17 11:30:00,negative,0.84
+14,ratna_dewi,Sangat puas dengan pelayanan yang diberikan,2024-01-17 13:45,positive,0.89
+15,agus_santoso,Standar saja tidak ada yang spesial,2024-01-17 15:10:00,neutral,0.63
