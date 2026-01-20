@@ -1,64 +1,111 @@
-# 📊 Sentiment Analysis Dashboard - Pemkot Semarang
+# 🎯📊 Sentiment Analysis Dashboard - Pemkot Semarang
 
 <div align="center">
 
-![React](https://img.shields.io/badge/React-18-blue)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-blue)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-blue)
-![License](https://img.shields.io/badge/License-Proprietary-red)
+<!-- Status Badges -->
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge&logo=github&logoColor=white)
+![Version](https://img.shields.io/badge/Version-2.0.0-blue?style=for-the-badge&logo=semantic-release)
+![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
 
-**Dashboard Analisis Sentimen Komentar Instagram @pemkotsemarang**
+<!-- Tech Stack Badges -->
+![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-[🚀 Quick Start](#-quick-start) • [📚 Features](#-features) • [🤖 AI Analysis](#-ai-analysis) • [📖 Documentation](#-documentation)
+<!-- Feature Badges -->
+![AI Powered](https://img.shields.io/badge/AI-Multi%20Provider-FF6B6B?style=flat-square)
+![Charts](https://img.shields.io/badge/Charts-Recharts-22c55e?style=flat-square)
+![CSV Support](https://img.shields.io/badge/CSV-3%20Formats-8B5CF6?style=flat-square)
+
+---
+
+### ✨ Dashboard Analisis Sentimen Komentar Instagram @pemkotsemarang ✨
+
+**Powered by Advanced AI & Interactive Visualizations**
+
+---
+
+### 🔗 Quick Navigation
+[🚀 Quick Start](#-quick-start) • [✨ Features](#-key-features) • [🤖 AI Analysis](#-ai-analysis) • [📚 Documentation](#-documentation) • [👥 Contributors](#-contributors)
+
+---
 
 </div>
 
----
-
 ## 🎯 Overview
 
-Dashboard web frontend interaktif untuk analisis sentimen komentar Instagram @pemkotsemarang. Dilengkapi dengan visualisasi data komprehensif, AI-powered analysis dengan auto-fallback system, dan design modern dengan tema cityscape Semarang.
+> 🌟 **Dashboard web frontend interaktif** untuk analisis sentimen komentar Instagram @pemkotsemarang dengan AI-powered analysis, visualisasi data komprehensif, dan design modern tema cityscape Semarang.
+
+<div align="center">
+
+```
+┌──────────────────────────────────────────┐
+│  📊 INTERACTIVE SENTIMENT ANALYZER 📊   │
+│                                          │
+│  ✨ Real-time Analytics                 │
+│  🤖 AI-Powered Insights                 │
+│  🎨 Modern Design Interface              │
+│  📱 Responsive & Mobile Ready            │
+└──────────────────────────────────────────┘
+```
+
+</div>
 
 ### ✨ Key Features
 
-- **📊 Visualisasi Data Lengkap**
-  - Stats Cards (Total komentar, sentimen positif/negatif/netral)
-  - Sentiment Trend Chart (Line chart tren sentimen)
-  - Sentiment Distribution Chart (Pie chart distribusi)
-  - Keyword Cloud (Word cloud kata kunci populer)
-  - Comments Table (Tabel komentar dengan filter, search, sort, pagination)
+#### 📊 Visualisasi Data Lengkap
+- ✅ **Stats Cards** - Total komentar, sentimen positif/negatif/netral dengan animasi
+- 📈 **Sentiment Trend Chart** - Line chart tren sentimen dengan smooth animations
+- 🥧 **Sentiment Distribution** - Pie chart interaktif distribusi sentimen
+- ☁️ **Keyword Cloud** - Word cloud kata kunci populer dengan hover effects
+- 📋 **Comments Table** - Tabel advanced dengan filter, search, sort, pagination
 
-- **🤖 AI Analysis** (Auto-Fallback System)
-  - Gemini 1.5 Flash (Primary)
-  - Llama 3.3 70B via Groq (Fallback #1)
-  - GPT-4o Mini via OpenAI (Fallback #2)
-  - Analisis mendalam: insight, trend, rekomendasi aksi
+#### 🤖 AI Analysis (Auto-Fallback System)
+```
+🟢 Primary     → Gemini 1.5 Flash
+🟡 Fallback #1 → Llama 3.3 70B (Groq)
+🔵 Fallback #2 → GPT-4o Mini (OpenAI)
+```
+- 📊 Ringkasan sentimen keseluruhan
+- 📈 Trend & analisis pola
+- 🎯 Insight utama (3-5 poin)
+- ⚠️ Area perhatian & masalah
+- 💡 Rekomendasi aksi konkret (3-5 langkah)
+- 🌟 Highlights positif
 
-- **🎨 Design Modern**
-  - Clean & modern interface
-  - Background cityscape Semarang
-  - Hero header dengan gradient merah maroon
-  - White cards dengan shadow
-  - Hero image Tugu Muda dengan overlay maroon
-  - Responsive design
+#### 🎨 Design Modern & Interaktif
+- ✨ **Clean Interface** - UI modern dengan gradient maroon
+- 🏙️ **Semarang Themed** - Background cityscape Semarang
+- 🎭 **Hero Header** - Gradient header dengan animasi
+- 🏛️ **Tugu Muda Image** - Hero image dengan overlay effects
+- 📱 **Fully Responsive** - Optimal di semua ukuran layar
+- ⚡ **Smooth Animations** - Framer Motion untuk transitions
 
-- **📁 CSV Upload**
-  - Upload 3 jenis CSV: Comments, Trend, Keywords
-  - Drag & drop atau click to browse
-  - Instant parsing & visualization
-  - Contoh CSV tersedia di `/public/examples/`
+#### 📁 CSV Upload (Smart Import)
+- 📤 Upload 3 jenis CSV: Comments, Trend, Keywords
+- 🎯 Drag & drop atau click to browse
+- ⚡ Instant parsing & real-time visualization
+- 📚 Contoh CSV di `/public/examples/`
+- ✔️ Format validation & error handling
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Dependencies
 
-- **React 18** dengan TypeScript
-- **Tailwind CSS 4** untuk styling
-- **Recharts** untuk visualisasi data
-- **Motion (Framer Motion)** untuk animasi
-- **Sonner** untuk toast notifications
-- **Vite** untuk build tooling
-- **Lucide React** untuk icons
+<div align="center">
+
+| Category | Technologies |
+|----------|---|
+| **Frontend Framework** | ![React 18](https://img.shields.io/badge/React-18.3-61DAFB?logo=react&logoColor=white) ![TypeScript 5](https://img.shields.io/badge/TypeScript-5.0+-3178C6?logo=typescript&logoColor=white) |
+| **Styling** | ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind-4.0-06B6D4?logo=tailwind-css&logoColor=white) ![PostCSS](https://img.shields.io/badge/PostCSS-8-DD3A0A?logo=postcss&logoColor=white) |
+| **Charts & Viz** | ![Recharts](https://img.shields.io/badge/Recharts-Latest-8884d8?logo=javascript&logoColor=white) ![Lucide Icons](https://img.shields.io/badge/Lucide-Icons-FF6B6B?logo=javascript) |
+| **Animation** | ![Framer Motion](https://img.shields.io/badge/Framer-Motion-0055FF?logo=framer&logoColor=white) |
+| **Notifications** | ![Sonner Toast](https://img.shields.io/badge/Sonner-Toast-000000?logo=javascript) |
+| **Build Tools** | ![Vite 5](https://img.shields.io/badge/Vite-5.0-646CFF?logo=vite&logoColor=white) |
+| **AI Providers** | ![Gemini](https://img.shields.io/badge/Google-Gemini-4285F4?logo=google&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-API-FF6B6B) ![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o-412991?logo=openai&logoColor=white) |
+
+</div>
 
 ---
 
@@ -348,27 +395,138 @@ pnpm build
 
 ---
 
-## 📝 License
+## 👥 Contributors
 
-**Proprietary Software** - © 2026 Pemerintah Kota Semarang
+<div align="center">
 
-Unauthorized copying, distribution, or use is strictly prohibited.
+### 🎨 Development Team
+
+| Role | Name | GitHub | Expertise |
+|------|------|--------|-----------|
+| 🎨 **Frontend Design** | **prasabara** | [@prasabara](https://github.com/prasabara) | UI/UX Design, Visual Design System |
+| 💻 **Frontend Development** | **AldenGittoHubbo** | [@AldenGittoHubbo](https://github.com/AldenGittoHubbo) | React Components, TypeScript |
+| ⚡ **Frontend Engineer** | **fauzanhabib37-coder** | [@fauzanhabib37-coder](https://github.com/fauzanhabib37-coder) | Performance, Optimization |
 
 ---
 
-## 👥 Support
+### 🌟 Team Highlights
 
-**Pemerintah Kota Semarang**
+<table>
+<tr>
+<td align="center" width="33%">
 
-- Email: admin@pemkotsemarang.go.id
-- Instagram: [@pemkotsemarang](https://instagram.com/pemkotsemarang)
+**prasabara** 🎨
+
+```
+Frontend Design & UI/UX
+├─ Visual Design System
+├─ Color Palette & Theme
+├─ Component Design
+└─ Responsive Layouts
+```
+
+</td>
+<td align="center" width="33%">
+
+**AldenGittoHubbo** 💻
+
+```
+Frontend Development
+├─ React Architecture
+├─ TypeScript Implementation
+├─ Component Development
+└─ State Management
+```
+
+</td>
+<td align="center" width="33%">
+
+**fauzanhabib37-coder** ⚡
+
+```
+Performance & Optimization
+├─ Code Optimization
+├─ Bundle Size Control
+├─ Animation Smoothness
+└─ Loading Performance
+```
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 📧 Support & Contact
+
+<div align="center">
+
+**Pemerintah Kota Semarang** 🏛️
+
+| Channel | Info |
+|---------|------|
+| 📧 **Email** | admin@pemkotsemarang.go.id |
+| 📱 **Instagram** | [@pemkotsemarang](https://instagram.com/pemkotsemarang) |
+| 🌐 **Website** | www.semarangkota.go.id |
+
+</div>
+
+---
+
+## 📝 License
+
+<div align="center">
+
+```
+╔════════════════════════════════════════════╗
+║  PROPRIETARY SOFTWARE LICENSE              ║
+║  © 2026 Pemerintah Kota Semarang          ║
+║                                            ║
+║  Unauthorized copying, distribution,       ║
+║  or use is strictly prohibited.            ║
+╚════════════════════════════════════════════╝
+```
+
+**Licensed Under**: Proprietary License  
+**License Status**: ✅ Active  
+**Violators**: 🚫 Subject to Legal Action
+
+</div>
+
+---
+
+## 🎉 Footer
+
+<div align="center">
+
+### ✨ Built with Passion for Kota Semarang ✨
+
+```
+╔════════════════════════════════════════════╗
+║                                            ║
+║  🎨 Modern Design                          ║
+║  📊 Advanced Visualizations               ║
+║  🤖 AI-Powered Intelligence                ║
+║  ⚡ High Performance                       ║
+║  🎯 User-Centric Interface                 ║
+║                                            ║
+║  Made with ❤️ by Creative Developers      ║
+║                                            ║
+╚════════════════════════════════════════════╝
+```
 
 ---
 
 <div align="center">
 
-**Built with ❤️ for Kota Semarang**
+![Stars](https://img.shields.io/github/stars/pemkotsemarang/sentiment-dashboard?style=social)
+![Forks](https://img.shields.io/github/forks/pemkotsemarang/sentiment-dashboard?style=social)
+![Watchers](https://img.shields.io/github/watchers/pemkotsemarang/sentiment-dashboard?style=social)
 
-🎨 **Modern Design** | 📊 **Data Visualization** | 🤖 **AI-Powered**
+### 👨‍💻 Happy Coding! 👩‍💻
+
+*Last Updated: January 2026*
 
 </div>
